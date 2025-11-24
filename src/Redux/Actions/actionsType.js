@@ -1,0 +1,1 @@
+export const GET_PROPS = "GET_PROPS";

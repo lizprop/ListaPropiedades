@@ -1,0 +1,32 @@
+.tabla-props {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 13px; /* Achica la letra en general */
+}
+
+.tabla-props thead th {
+    background-color: #f1f1f1;
+    font-weight: bold;
+    padding: 8px;
+}
+
+.tabla-props tbody td {
+    padding: 6px;
+}
+
+.tabla-props,
+.tabla-props th,
+.tabla-props td {
+    border: 1px solid #ccc;
+}
+
+.tabla-props tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.sortable {
+    cursor: pointer;
+    user-select: none;
+}
